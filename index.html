@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bagchal Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div id="startScreen">
+    <div class="start-card">
+      <h2>Bagchal Game</h2>
+      <button onclick="startGame('friend')">Play with Friend</button>
+      <button onclick="startGame('computer_goat')">Play as Tiger (vs Computer Goat)</button>
+      <button onclick="startGame('computer_tiger')">Play as Goat (vs Computer Tiger)</button>
+    </div>
+  </div>
+
+  <h1>Bagchal</h1>
+
+  <div id="gameScreen" class="hidden">
+    <div id="info">Loading game...</div>
+    <div id="boardContainer">
+      <svg id="lines" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="board"></div>
+    </div>
+    <div id="controls">
+      <button onclick="resetGame()">Restart Game</button>
+      <button id="musicBtn" onclick="Game.toggleMusic()">🔊 Play Music</button>
+    </div>
+  </div>
+
+  <!-- Audio Elements -->
+  <audio id="bgMusic" loop>
+    <source src="Zulfein - Mehul Mahesh Prod By Dj AYnik (Official Visualizer Video) Latest Hindi Romantic Song 2025.mp4" type="audio/mpeg" />
+  </audio>
+  <audio id="goatMoveSfx" src="goat-sound-effect-390305.mp3"></audio>
+  <audio id="tigerMoveSfx" src="powerful-lion-roar-sound-effect-high-quality-sfx-444190 copy.mp3"></audio>
+  <audio id="captureSfx" src="wps_wid.cid-374054775.1754154307(16).exe"></audio>
+  <audio id="winSfx" src="Wake_up_to_Reality_-_Madara_Uchiha_s_words_(SkySound.cc).mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
